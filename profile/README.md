@@ -2,7 +2,7 @@
 
 # Glinbor
 
-**Apps independientes, sin cuentas obligatorias y pensadas para funcionar sin conexión.**
+**Ingeniería de software independiente: aplicaciones multiplataforma diseñadas, construidas y mantenidas con cuidado.**
 
 Hechas por [Guillermo Linares](https://github.com/Glinbor10) · Sevilla
 
